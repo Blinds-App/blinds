@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blinds — Hide Private Apps During Windows Screen Sharing</title>
+  <meta name="description" content="Blinds keeps selected Windows apps 100% visible and usable to you while hiding them completely from Zoom, Google Meet, Microsoft Teams, Discord, and OBS." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="Blinds logo" />
+        <span>Blinds</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:support@blindsapp.example">Support</a>
+      </nav>
+      <a href="#pricing" class="btn btn-primary">Download Blinds</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill-badge">
+          <span class="dot"></span>
+          Windows 10 &amp; 11 Screen-Share Privacy
+        </div>
+        <h1>Hide private apps from viewers.<br />Keep them visible to you.</h1>
+        <p class="lead">
+          Share your entire screen on Zoom, Google Meet, Microsoft Teams, Discord, or OBS without exposing Slack DMs, WhatsApp, emails, or personal tabs.
+        </p>
+        <div class="hero-actions">
+          <a href="#download-free" class="btn btn-primary" id="download-free">Download Free for Windows</a>
+          <a href="#pricing" class="btn btn-secondary">Buy Pro Lifetime — $12 / ₹699</a>
+        </div>
+        <p class="smartscreen-note">
+          Portable Windows 10/11 (64-bit) single executable • Includes a 7-day Pro trial inside the app
+        </p>
+
+        <!-- Interactive Live Preview -->
+        <div class="demo-shell cloaked" id="demoShell">
+          <div class="demo-topbar">
+            <div>
+              <div class="demo-title">Interactive Screen-Share Preview</div>
+              <div class="demo-subtitle">See the difference between your monitor and what meeting attendees watch</div>
+            </div>
+            <button type="button" class="switch-btn" id="demoToggleBtn">
+              <span id="demoBtnLabel">Blinds Cloak: ON</span>
+              <span class="switch-track"></span>
+            </button>
+          </div>
+
+          <div class="demo-screens">
+            <div class="screen-card presenter-screen">
+              <div class="screen-label">
+                <span>Your Physical Monitor (Presenter)</span>
+                <span class="screen-tag live">100% Usable</span>
+              </div>
+              <div class="mock-desktop">
+                <div class="mock-windows">
+                  <div class="mock-win">
+                    <div class="mock-win-head">Presentation Slides</div>
+                    <div class="mock-win-body">Q4 Product Roadmap &amp; Live Demo Walkthrough</div>
+                  </div>
+                  <div class="mock-win private-win">
+                    <div class="mock-win-head">💬 Slack — Private DMs</div>
+                    <div class="mock-win-body">Salary sheet review, personal notes &amp; client messages stay sharp for you.</div>
+                  </div>
+                </div>
+                <div class="mock-taskbar">
+                  <span class="tb-icon">Slides</span>
+                  <span class="tb-icon tb-private">Slack</span>
+                  <span class="tb-icon">Chrome</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="screen-card viewer-screen">
+              <div class="screen-label">
+                <span>Zoom / Meet / OBS Viewers See</span>
+                <span class="screen-tag" id="viewerBadge">Protected</span>
+              </div>
+              <div class="mock-desktop">
+                <div class="mock-windows">
+                  <div class="mock-win">
+                    <div class="mock-win-head">Presentation Slides</div>
+                    <div class="mock-win-body">Q4 Product Roadmap &amp; Live Demo Walkthrough</div>
+                  </div>
+                  <div class="mock-win private-win">
+                    <div class="mock-win-head">💬 Slack — Private DMs</div>
+                    <div class="mock-win-body">Salary sheet review, personal notes &amp; client messages stay sharp for you.</div>
+                  </div>
+                </div>
+                <div class="mock-taskbar">
+                  <span class="tb-icon">Slides</span>
+                  <span class="tb-icon tb-private">Slack</span>
+                  <span class="tb-icon">Chrome</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for live demos, calls, and streams</h2>
+          <p>Native Windows capture protection — no laggy overlays blocking your buttons or tabs.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Zero UI Obstruction</h3>
+            <p>Unlike gray overlay boxes, Blinds uses Windows Display Affinity so your windows remain completely clickable, sharp, and draggable.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🫥</div>
+            <h3>Taskbar &amp; Alt+Tab Hiding</h3>
+            <p>Remove cloaked app icons from both the Windows Taskbar and Alt+Tab switcher while presenting so viewers don't even see them open.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Smart Call Triggers</h3>
+            <p>Automatically cloak your chosen profile the moment Zoom, Microsoft Teams, Google Meet, Discord, or OBS Studio starts sharing.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎛️</div>
+            <h3>Profiles &amp; Panic Hotkey</h3>
+            <p>Switch between Client Demo, Twitch Stream, or Classroom presets, or tap Ctrl+Shift+H from anywhere to cloak instantly.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Multi-Monitor Picker</h3>
+            <p>Click the crosshair picker to highlight and cloak any window across laptops, external monitors, and 4K displays.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👻</div>
+            <h3>Self-Hidden Dashboard</h3>
+            <p>Blinds itself and its picker overlay are automatically excluded from screen capture—toggle apps mid-call without viewers noticing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple, one-time pricing</h2>
+          <p>Start free with 2 apps, or unlock Blinds Pro forever with zero monthly subscriptions.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <div class="price-tier">Free</div>
+              <div class="price-amount">$0 <span>/ ₹0 forever</span></div>
+              <p class="price-desc">Ideal for occasional calls and quick privacy checks.</p>
+              <ul class="feature-list">
+                <li>Cloak up to 2 apps simultaneously</li>
+                <li>100% visible &amp; interactive to presenter</li>
+                <li>Self-hidden Blinds window &amp; crosshair picker</li>
+                <li>7-day free Pro trial built in</li>
+              </ul>
+            </div>
+            <a href="#download-free" class="btn btn-secondary">Download Blinds.exe</a>
+          </div>
+
+          <div class="price-card featured">
+            <div>
+              <div class="price-tier">Blinds Pro — Lifetime</div>
+              <div class="price-amount">$12 <span>/ ₹699 one-time</span></div>
+              <p class="price-desc">Pay once, activate on up to 3 Windows PCs, no recurring fees.</p>
+              <ul class="feature-list">
+                <li>Unlimited cloaked apps simultaneously</li>
+                <li>Hide cloaked icons from Taskbar &amp; Alt+Tab</li>
+                <li>Smart Triggers for Zoom, Teams, Meet, OBS &amp; Discord</li>
+                <li>Custom Profiles &amp; Global Panic Hotkey (Ctrl+Shift+H)</li>
+                <li>System Tray background mode</li>
+              </ul>
+            </div>
+            <a href="https://dodopayments.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy Pro License</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h4>What do viewers see when an app is cloaked?</h4>
+            <p>On Zoom, Microsoft Teams, Google Meet, Discord, and OBS Display Capture, Windows excludes the cloaked window from screen capture so viewers only see a clean blackout box—even if you are actively typing inside it.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Does it require installing .NET or extra runtimes?</h4>
+            <p>No. Blinds is distributed as a self-contained single Windows executable (Windows 10 / Windows 11 64-bit). Just download and run.</p>
+          </div>
+          <div class="faq-item">
+            <h4>How do I receive my Pro license key?</h4>
+            <p>After completing checkout via Dodo Payments (supporting UPI and international cards), your license key arrives immediately by email. Paste it into the Blinds Pro modal inside the app to unlock lifetime access.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Can I contact support or request a refund?</h4>
+            <p>Yes! Email <a href="mailto:support@blindsapp.example" style="color: var(--blue);">support@blindsapp.example</a> within 7 days of purchase for a full refund under our <a href="refund.html" style="color: var(--blue);">Refund Policy</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Blinds · Built by Sathya K R (India) · Support: <a href="mailto:support@blindsapp.example" style="color: var(--text);">support@blindsapp.example</a></div>
+      <div class="footer-links">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const demoShell = document.getElementById('demoShell');
+    const toggleBtn = document.getElementById('demoToggleBtn');
+    const btnLabel = document.getElementById('demoBtnLabel');
+    const viewerBadge = document.getElementById('viewerBadge');
+
+    toggleBtn.addEventListener('click', () => {
+      const isCloaked = demoShell.classList.toggle('cloaked');
+      btnLabel.textContent = isCloaked ? 'Blinds Cloak: ON' : 'Blinds Cloak: OFF';
+      viewerBadge.textContent = isCloaked ? 'Protected' : 'Exposed!';
+      viewerBadge.style.color = isCloaked ? 'var(--green)' : '#ff453a';
+      viewerBadge.style.background = isCloaked ? 'rgba(48, 209, 88, 0.14)' : 'rgba(255, 69, 58, 0.15)';
+    });
+  </script>
+</body>
+</html>
